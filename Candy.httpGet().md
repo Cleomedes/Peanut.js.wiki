@@ -14,4 +14,7 @@ console.log(glossary_get[0].title)
 
 ```
 Output:
+
+```
+"example glossary" 
 ```
