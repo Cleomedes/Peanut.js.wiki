@@ -1,4 +1,10 @@
 _<font color=red>**REQUIRES HTML**</font>_
+Format:
+``` javascript
+Candy.newList( ARRAY OF LIST ITEMS , [ LIST TYPE , "li"])
+// List Type is usually ol or ul
+``` 
+
 
 Creates new menu/list with the values and tags provided.
 
