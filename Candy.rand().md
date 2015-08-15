@@ -2,7 +2,9 @@
 Simply generate a random number between defined values. 
 example
 ```javascript
-Candy.rand(1, 100)
+var num = 1
+
+console.log(Candy.rand(num, 100))
 ```
 
 Output:
