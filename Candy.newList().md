@@ -19,9 +19,9 @@ ol(ordered list) is the list type for the list itself.
 li is the list type for each value. 
 Output:
 ``` 
-JAN
-FEB
-OCT
+1. JAN
+2. FEB
+3. OCT
 ``` 
 Also works with predefined Arrays
 
