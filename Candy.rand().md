@@ -1,5 +1,12 @@
+
+Simply generate a random number between defined values. 
+example
 ```javascript
-function test() {
-  console.log("notice the blank line before this function?");
-}
+Candy.rand(1, 100)
+```
+
+Output:
+
+```javascript
+23
 ```
