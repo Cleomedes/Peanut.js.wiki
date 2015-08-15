@@ -1,6 +1,12 @@
 
 Simply generate a random number between defined values. 
-example
+
+Format:
+``` javascript
+Candy.rand( FIRST NUMBER, SECOND NUMBER )
+```
+
+Example
 ```javascript
 var num = 1
 
