@@ -4,7 +4,7 @@ Randomly outputs a value from an array
 Example:
 ```javascript
 var arr = ["foo", "bar"]
-Candy.shuffle(arr)
+console.log(Candy.shuffle(arr))
 ```
 
 Output
