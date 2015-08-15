@@ -1,4 +1,5 @@
 _<font color=red>**REQUIRES HTML**</font>_
+
 Format:
 ``` javascript
 Candy.newList( ARRAY OF LIST ITEMS , [ LIST TYPE , "li"])
