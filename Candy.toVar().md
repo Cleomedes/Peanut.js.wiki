@@ -1,5 +1,10 @@
 Converts a string into a variable.
 
+Format:
+``` javascript
+Candy.toVar( VARIABLE NAME, WHAT THE VARIABLE CONTAINS)
+```
+
 Example Usage:
 ``` javascript
 var User = function(name, job){
