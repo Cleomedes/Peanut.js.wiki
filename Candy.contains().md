@@ -4,7 +4,7 @@ Example:
 ``` javascript
 var arr = ["foo", "bar", "tree"]
 
-console.log(Candy.contains(arr, "foo")
+console.log(Candy.contains(arr, "foo"))
 
 ```
 
