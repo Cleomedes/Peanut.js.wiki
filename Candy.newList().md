@@ -1,4 +1,5 @@
-<font color=red>**REQUIRES HTML**</font>
+_<font color=red>**REQUIRES HTML**</font>_
+
 Creates new menu/list with the values and tags provided.
 
 Example:
