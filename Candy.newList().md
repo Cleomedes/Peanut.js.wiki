@@ -22,6 +22,20 @@ JAN
 FEB
 OCT
 ``` 
+Also works with predefined Arrays
+
+``` html
+<html>
+<head>
+<script src="Candy.js"></script>
+<script>
+var candy_arr = ["BUTTERSCOTCH", "PEPPERMINT", "LOLLIPOPS"]
+Candy.newList(candy_arr, ["ol", "li"])
+</script>
+</head>
+<html>
+
+```
 HTML list types:
 * ul
 * ol
