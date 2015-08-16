@@ -7,7 +7,7 @@ Candy.remove( ARRAY, VALUE )
 
 Usage Example:
 ``` javascript
-var arr = [foo, bar, tree]
+var arr = ["foo", "bar", "tree"]
 console.log("Before:"+arr);
 Candy.remove(arr, "tree");
 console.log("After:"+arr);
