@@ -15,5 +15,6 @@ console.log("After:"+arr);
 ```
 
 Output:
+
 ![](http://i.imgur.com/g69qJFP.png)
  
