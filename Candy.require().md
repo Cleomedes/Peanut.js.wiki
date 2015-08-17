@@ -6,7 +6,7 @@ Template:
 ``` javascript
 Candy.require("path/file")
 ```
-
+Usage:
 ``` javascript
 Candy.require("files/Candy.js")
 Candy.require("Jquery.js")
