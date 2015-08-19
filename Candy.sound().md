@@ -39,6 +39,6 @@ Contrary to .stop(), .remove() will not allow the audio file to played again.
 
 Example usage:
 ```javascript
-Band = new Sound("music/bandsounds.mp3", 100, false);
+Band = new Candy.sound("music/bandsounds.mp3", 100, false);
 Band.play()
 ```
