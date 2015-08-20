@@ -5,7 +5,7 @@ Format:
 var Music = new Candy.sound("PATH", VOLUME, LOOP)
 ```
 PATH is the actual file and where its coming from...
-say I'm loading a music file that's stored in the local folder "Music" then my path would be "Music/sound.mp3"
+say I'm loading a music file that's stored in the local folder "Music" then my path would be ``` "Music/sound.mp3" ```
 
 VOLUME is the the level of sound it will play from 0-100...
 
