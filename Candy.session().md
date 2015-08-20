@@ -13,7 +13,11 @@ Session.call()
 ```
 
 Once called you can access all the functions:
+
+The ```.ENV()``` function, which returns the ```OS``` of the USER's computer
 ```javascript
+var Session = new Candy.session()
+Session.call()
 Session.ENV() // Returns the environment or 'OS' 
 ```
 
@@ -22,8 +26,10 @@ Output:
 'Windows'
 ```
 
-Also
+Also ```.get``` returns a list of all the functions the Library has...
 ``` javascript
+var Session = new Candy.session()
+Session.call()
 Session.get()
 ```
 Output
@@ -31,4 +37,16 @@ Output
 /*
 Returns a list of all of the functions...
 */
+```
+
+Then there's the ```.getIP()``` returns the IP of the USER
+``` javascript
+var Session = new Candy.session()
+Session.call()
+Session.getIP()
+```
+
+Output:
+``` javascript
+"999.999.999.999"
 ```
