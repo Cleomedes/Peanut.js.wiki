@@ -48,5 +48,5 @@ Session.getIP()
 
 Output:
 ``` javascript
-"999.999.999.999"
+"127.0.0.1"
 ```
