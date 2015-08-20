@@ -9,7 +9,7 @@ say I'm loading a music file that's stored in the local folder "Music" then my p
 
 ```VOLUME``` is the the level of sound it will play from 0-100...
 
-```LOOP``` is set to either true or false, if ```LOOP``` is set to true then the audio will continue to play and vice versa...
+```LOOP``` is set to either ```true``` or ```false```, if ```LOOP``` is set to true then the audio will continue to play and vice versa...
 
 Example Usage:
 ```javascript
@@ -30,7 +30,7 @@ It will stop the audio file, but can be started again.
 ```javascript
 BackgroundM.init(volume, loop)
 ```
-Re-define the arguments (VOLUME AND LOOP) previously defined in ```javascript new Sound( VOLUME, LOOP )```
+Re-define the arguments (VOLUME AND LOOP) previously defined in ```new Sound( VOLUME, LOOP )```
 
 ```javascript
 BackgroundM.remove()
