@@ -8,13 +8,12 @@ Example:
 
 ``` javascript
 // The link contains an example JSON string.
-var glossary = Candy.httpGet("http://pastebin.com/raw.php?i=U75TzC8f")
-var glossary_get = JSON.parse(glossary)
-console.log(glossary_get[0].title)
+var x = Candy.httpGet("https://api.myjson.com/bins/2eoy0")
+var y = JSON.parse(x)
+console.log(y.name)
 
 ```
 Output:
-
-```javascript
-"example glossary" 
+``` javascript
+"A green door"
 ```
