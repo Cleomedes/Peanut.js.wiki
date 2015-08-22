@@ -1,4 +1,4 @@
-Returns true or false if an array or string contains a value.
+Returns ```true``` or ```false``` if an array or string contains a value.
 
 Format:
 ``` javascript
@@ -20,7 +20,7 @@ true
 Example:
 ``` javascript
 var str = "I had fun in mexico!"
-console.log(Candy.constains(str, "fun");
+console.log(Candy.constains(str, "metropolis");
 ```
 
 Output:
