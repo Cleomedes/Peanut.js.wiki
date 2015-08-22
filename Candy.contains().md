@@ -1,8 +1,8 @@
-Returns true or false if an array contains a value.
+Returns true or false if an array or string contains a value.
 
 Format:
 ``` javascript
-Candy.contains( ARRAY, VALUE )
+Candy.contains( ARRAY OR STRING, VALUE )
 ``` 
 Example:
 ``` javascript
@@ -15,4 +15,15 @@ console.log(Candy.contains(arr, "foo"))
 Output:
 ``` javascript
 true
+```
+
+Example:
+``` javascript
+var str = "I had fun in mexico!"
+console.log(Candy.constains(str, "fun");
+```
+
+Output:
+``` c++
+false
 ```
