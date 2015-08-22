@@ -1,3 +1,4 @@
+**REQUIRES HTML**
 Establish, manage, and play sound files.
 
 Format: 
