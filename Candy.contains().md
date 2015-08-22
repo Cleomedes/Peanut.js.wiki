@@ -20,7 +20,7 @@ true
 Example:
 ``` javascript
 var str = "I had fun in mexico!"
-console.log(Candy.constains(str, "metropolis");
+console.log(Candy.contains(str, "metropolis");
 ```
 
 Output:
