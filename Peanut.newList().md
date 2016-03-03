@@ -2,7 +2,7 @@ _<font color=red>**REQUIRES HTML**</font>_
 
 Format:
 ``` javascript
-Candy.newList( ARRAY OF LIST ITEMS , [ LIST TYPE , "li"])
+Peanut.newList( ARRAY OF LIST ITEMS , [ LIST TYPE , "li"])
 // List Type is usually ol or ul
 ``` 
 
@@ -13,9 +13,9 @@ Example:
 ``` html
 <html>
 <head>
-<script src="Candy.js"></script>
+<script src="peanut.js"></script>
 <script>
-Candy.newList(["JAN", "FEB", "OCT"], ["ol", "li"])
+Peanut.newList(["JAN", "FEB", "OCT"], ["ol", "li"])
 </script>
 </head>
 <html>
@@ -35,10 +35,10 @@ Also works with predefined Arrays
 ``` html
 <html>
 <head>
-<script src="Candy.js"></script>
+<script src="peanut.js"></script>
 <script>
 var candy_arr = ["BUTTERSCOTCH", "PEPPERMINT", "LOLLIPOPS"]
-Candy.newList(candy_arr, ["ol", "li"])
+Peanut.newList(candy_arr, ["ol", "li"])
 </script>
 </head>
 <html>
