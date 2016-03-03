@@ -1,1 +1,1 @@
-Welcome to the CandyJS documentation!
+Welcome to the Peanut.js documentation!
