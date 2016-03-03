@@ -4,7 +4,7 @@ Establish, manage, and play sound files.
 
 Format: 
 ``` javascript
-var Music = new Candy.sound("PATH", VOLUME, LOOP)
+var Music = new Peanut.sound("PATH", VOLUME, LOOP)
 ```
 ```PATH``` is the actual file and where its coming from...
 say I'm loading a music file that's stored in the local folder "Music" then my path would be ``` "Music/sound.mp3" ```
@@ -15,7 +15,7 @@ say I'm loading a music file that's stored in the local folder "Music" then my p
 
 Example Usage:
 ```javascript
-var BackgroundM = new Candy.sound("Music/background.mp3", 100, true)
+var BackgroundM = new Peanut.sound("Music/background.mp3", 100, true)
 ```
 
 Next you have functions that the sound can perform like
@@ -41,6 +41,6 @@ Contrary to ```.stop()```, ```.remove()``` will not allow the audio file to play
 
 Example usage:
 ```javascript
-Band = new Candy.sound("music/bandsounds.mp3", 100, false);
+Band = new Peanut.sound("music/bandsounds.mp3", 100, false);
 Band.play()
 ```
