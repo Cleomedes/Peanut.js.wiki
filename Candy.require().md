@@ -4,10 +4,10 @@ Ideal for loading Libraries into your project
 
 Template:
 ``` javascript
-Candy.require("path/file")
+Peanut.require("path/file")
 ```
 Usage:
 ``` javascript
-Candy.require("files/Candy.js")
-Candy.require("Jquery.js")
+Peanut.require("files/peanut.js")
+Peanut.require("Jquery.js")
 ```
