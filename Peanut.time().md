@@ -2,7 +2,7 @@ Returns the time in Hours:Minutes AM/PM format.
 
 Example:
 ```javascript
-time = Candy.time();
+time = Peanut.time();
 console.log(time)
 ```
 Output:
