@@ -2,7 +2,7 @@ Converts a string into a variable.
 
 Format:
 ``` javascript
-Candy.toVar( VARIABLE NAME, WHAT THE VARIABLE CONTAINS)
+Peanut.toVar( VARIABLE NAME, WHAT THE VARIABLE CONTAINS)
 ```
 
 Example Usage:
@@ -13,7 +13,7 @@ var User = function(name, job){
 }
 var get_name = prompt("What is your name?") // In this example my name is "Heark"
 var user_name = get_name
-Candy.toVar(get_name, new User(user_name, "Newbie"))
+Peanut.toVar(get_name, new User(user_name, "Newbie"))
 
 console.log(Heark.name);
 console.log(Heark.job);
