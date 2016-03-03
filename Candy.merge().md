@@ -3,7 +3,7 @@ Merge two arrays into a single array.
 Format:
 
 ``` javascript
-Candy.merge( ARRAY, ARRAY_2 )
+Peanut.merge( ARRAY, ARRAY_2 )
 ``` 
 
 Example Usage:
@@ -13,7 +13,7 @@ var Employees_2015 = ["Hillary", "Nate", "Dan"]
 
 // Entering the same array twice will return an error. BEWARE.
 
-var Total_employees = Candy.merge(Employees_2014, Employees_2015)
+var Total_employees = Peanut.merge(Employees_2014, Employees_2015)
 console.log(Total_employees)
 ``` 
 
