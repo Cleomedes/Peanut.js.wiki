@@ -2,13 +2,13 @@ Returns ```true``` or ```false``` if an array or string contains a value.
 
 Format:
 ``` javascript
-Candy.contains( ARRAY OR STRING, VALUE )
+Peanut.contains( ARRAY OR STRING, VALUE )
 ``` 
 Example:
 ``` javascript
 var arr = ["foo", "bar", "tree"]
 
-console.log(Candy.contains(arr, "foo"))
+console.log(Peanut.contains(arr, "foo"))
 
 ```
 
@@ -20,7 +20,7 @@ true
 Example:
 ``` javascript
 var str = "I had fun in mexico!"
-console.log(Candy.contains(str, "metropolis");
+console.log(Peanut.contains(str, "metropolis");
 ```
 
 Output:
