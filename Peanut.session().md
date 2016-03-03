@@ -1,4 +1,4 @@
-A Candy session is a connection to the Library itself and allows for access to new functions.
+A Peanut session is just functions within a function
 
 Create a session... (make the function list smaller)
 ``` javascript
@@ -25,6 +25,17 @@ e.ENV() // Returns the environment or 'OS'
 Output:
 ``` javascript
 'Windows'
+```
+The ```.Browser()``` function returns the name of the browser
+```javascript
+var e = new Peanut.session()
+e.call()
+e.Browser();
+```
+
+Output:
+``` javascript
+'Microsoft Edge'
 ```
 
 Also ```.get``` returns a list of all the functions the Library has...
