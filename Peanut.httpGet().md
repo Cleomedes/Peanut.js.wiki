@@ -20,5 +20,5 @@ Output:
 >                             6/5/91
 >                              by
 >                     William S. Ataras III
-                            > ......
+                             ......
 
