@@ -2,7 +2,8 @@
 
 ## Description:
 Dynamically loads a remote or local JSON file into your code with callback functionality.
-See [Translator Example](https://github.com/Cleomedes/Peanut.js/tree/master/examples/translator)
+
+### See [Translator Example](https://github.com/Cleomedes/Peanut.js/tree/master/examples/translator)
 
 ## Usage:
 
